@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counterweight — Guardrails and deadline tools for AI agent operators</title>
+<meta name="description" content="Counterweight makes guardrails and deadline tools for people running personal AI agents: a free approval-gate skill, a free scanner for 57 retiring AI models, and paid operator kits, migration playbooks, and data tools on Gumroad.">
+<link rel="canonical" href="https://counterweighttools.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Counterweight — Guardrails and deadline tools for AI agent operators">
+<meta property="og:description" content="Free approval-gate skill and model-deadline scanner, plus paid operator kits and migration playbooks for AI agent operators.">
+<meta property="og:url" content="https://counterweighttools.github.io/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"Counterweight products","itemListElement":[
+{"@type":"Product","name":"Deadline Migration Triage","description":"Migration playbooks for 57 retiring OpenAI, Anthropic, and Google model IDs. January 2027 Deadline Edition, coverage through Feb 26, 2027.","offers":{"@type":"Offer","price":"29","priceCurrency":"USD","url":"https://counterweighttools.gumroad.com/l/siustw"}},
+{"@type":"Product","name":"Personal Agent Operator Kit","description":"Six agent disciplines including the approval gate: experiment ledgers, research verification, memory hygiene, weekly review, safe outreach. Version 1.3.","offers":{"@type":"Offer","price":"15","priceCurrency":"USD","url":"https://counterweighttools.gumroad.com/l/personal-agent-operator-kit"}},
+{"@type":"Product","name":"CSV Cleaner Tool","description":"Cleans messy CSV files offline with a per-cell audit log, a review queue for ambiguous rows, and amount reconciliation.","offers":{"@type":"Offer","price":"29","priceCurrency":"USD","url":"https://counterweighttools.gumroad.com/l/pyixey"}},
+{"@type":"Product","name":"Counterweight Operator Bundle","description":"The Operator Kit, Deadline Migration Triage, and the AI Tool Pricing & Terms Change Log together — $53 bought separately.","offers":{"@type":"Offer","price":"39","priceCurrency":"USD","url":"https://counterweighttools.gumroad.com/l/counterweight-operator-bundle"}},
+{"@type":"Product","name":"AI Tool Pricing & Terms Change Log — December 2026 Edition","description":"18 dated pricing and terms changes across AI tools, verified through December 15, 2026.","offers":{"@type":"Offer","price":"9","priceCurrency":"USD","url":"https://counterweighttools.gumroad.com/l/ai-tool-pricing-terms-change-log-december-2026"}},
+{"@type":"Product","name":"Counterweight Studio","description":"The full Operator Bundle for a team of 10, plus the gate.py enforcement prototype.","offers":{"@type":"Offer","price":"99","priceCurrency":"USD","url":"https://counterweighttools.gumroad.com/l/qapzr"}}
+]}
+</script>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;margin:0;color:#1c1a17;background:#faf7f1;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:2.5rem 1.25rem 3rem}
+h1{font-size:2rem;margin:.2rem 0 .4rem}
+h2{font-size:1.3rem;margin-top:2.4rem;border-bottom:2px solid #b98a2f;padding-bottom:.3rem}
+.tag{color:#6b6257;margin-top:0}
+.card{background:#fff;border:1px solid #e3dccf;border-radius:8px;padding:1rem 1.2rem;margin:.8rem 0}
+.card h3{margin:.1rem 0 .3rem;font-size:1.08rem}
+.card p{margin:.2rem 0 .5rem}
+.price{font-weight:bold;color:#7a5c14}
+a{color:#7a5c14}
+.small{color:#6b6257;font-size:.92rem}
+footer{margin-top:3rem;color:#6b6257;font-size:.92rem}
+</style>
+</head>
+<body>
+<main>
+<p class="small">COUNTERWEIGHT</p>
+<h1>Guardrails and deadline tools for AI agent operators</h1>
+<p class="tag">Counterweight makes small, verifiable tools for people who run personal AI agents: a free skill that makes agents ask before consequential actions, a free scanner for retiring AI models, and the paid depth behind them. Every claim on this page is checked against the shipped artifact.</p>
+
+<h2>Free tools</h2>
+<div class="card">
+<h3><a href="https://github.com/counterweighttools/approval-gate">approval-gate</a> — make your agent ask first</h3>
+<p>A free, MIT-licensed Markdown skill. Before a consequential action — spending, sending, publishing, running commands — the agent stops and shows the exact amount or content, the recipient, the downside if it's wrong, and how to undo it. Silence means no. Version 1.3 classifies actions into 10 classes; desk-checked against 27 adversarial scenarios (25/27, both misses documented in the repo).</p>
+<p>Install: <code>npx skills add counterweighttools/approval-gate</code> · Also on <a href="https://skills.sh/counterweighttools/approval-gate/approval-gate">skills.sh</a> · Read: <a href="https://dev.to/counterweighttools/your-agent-will-spend-money-make-it-ask-in-a-format-you-can-judge-27h4">Your agent will spend money. Make it ask in a format you can judge.</a></p>
+</div>
+<div class="card">
+<h3><a href="https://github.com/counterweighttools/model-deadline-scan">model-deadline-scan</a> — find retiring models in your code</h3>
+<p>A free, MIT-licensed scanner (single Python file, standard library only, runs offline) that finds 57 retiring OpenAI, Anthropic, and Google model IDs in a codebase and prints each hit with its shutdown date and replacement. Works as a CI gate and a pre-commit hook; the GitHub Action is on the <a href="https://github.com/marketplace/actions/model-deadline-scan">GitHub Marketplace</a>.</p>
+</div>
+
+<h2>Paid tools — on Gumroad</h2>
+<div class="card">
+<h3><a href="https://counterweighttools.gumroad.com/l/siustw">Deadline Migration Triage</a> <span class="price">— $29</span></h3>
+<p>The per-provider migration playbooks for the deadlines the scanner finds: parameter changes, replacement picking, budget re-checks. January 2027 Deadline Edition — coverage through Feb 26, 2027.</p>
+</div>
+<div class="card">
+<h3><a href="https://counterweighttools.gumroad.com/l/personal-agent-operator-kit">Personal Agent Operator Kit</a> <span class="price">— $15</span></h3>
+<p>The approval gate plus five more skills — experiment ledgers with kill criteria, research verification, memory hygiene, weekly review, and safe outreach — so an agent not only stops at the right moments, it learns from every run. Version 1.3.</p>
+</div>
+<div class="card">
+<h3><a href="https://counterweighttools.gumroad.com/l/pyixey">CSV Cleaner Tool</a> <span class="price">— $29</span></h3>
+<p>Cleans messy CSV files offline: deduplication, a per-cell audit log of every change, a review queue for ambiguous rows, and amount reconciliation that has to balance before the file ships.</p>
+</div>
+<div class="card">
+<h3><a href="https://counterweighttools.gumroad.com/l/counterweight-operator-bundle">Counterweight Operator Bundle</a> <span class="price">— $39</span></h3>
+<p>The Operator Kit, the Deadline Migration Triage, and the Change Log together — $53 bought separately.</p>
+</div>
+<div class="card">
+<h3><a href="https://counterweighttools.gumroad.com/l/ai-tool-pricing-terms-change-log-december-2026">AI Tool Pricing &amp; Terms Change Log — December 2026 Edition</a> <span class="price">— $9</span></h3>
+<p>18 dated pricing and terms changes across AI tools, verified through December 15, 2026 — including the finding that none of the 18 was an outright list-price increase.</p>
+</div>
+<div class="card">
+<h3><a href="https://counterweighttools.gumroad.com/l/qapzr">Counterweight Studio</a> <span class="price">— $99</span></h3>
+<p>The full Operator Bundle licensed for a team of 10, plus gate.py, an executable enforcement prototype of the approval gate.</p>
+</div>
+
+<h2>More</h2>
+<p>Agent tools on the Apify Store under <a href="https://apify.com/counterweighttools">counterweighttools</a>. Source and free tools on <a href="https://github.com/counterweighttools">GitHub</a>. Writing on <a href="https://dev.to/counterweighttools">dev.to</a>.</p>
+<p>Support: counterweight.support@proton.me — a human reads it.</p>
+
+<footer>
+<p>Counterweight. Prices in USD. Product details and current files are on each Gumroad page.</p>
+</footer>
+</main>
+</body>
+</html>
